@@ -1,0 +1,315 @@
+{
+  "personal": {
+    "name": "Douglas Natha Arias",
+    "title": "Full-Stack JavaScript Engineer",
+    "subtitle": "TypeScript, Node.js & AWS Specialist",
+    "description": "Con más de 7 años de experiencia en desarrollo full-stack JavaScript, me especializo en construir sistemas backend robustos y APIs escalables usando TypeScript, Node.js y AWS.",
+    "location": "Guayaquil, Ecuador",
+    "contact": {
+      "email": "rickygx.90@gmail.com",
+      "phone": "+593 99 637 3523",
+      "linkedin": "linkedin.com/in/douglas-natha-arias-39bba4140",
+      "website": "rickygx90.github.io/douglasweb/",
+      "github": "rickygx90"
+    },
+    "about": {
+      "summary": "Full-Stack JavaScript & TypeScript Developer | Backend & AWS Specialist",
+      "detailed": "With 7+ years of experience in full-stack JavaScript development, I specialize in building robust backend systems and scalable APIs using TypeScript, Node.js, and AWS cloud services. Currently, 90% of my work focuses on backend development, where I excel at creating efficient, maintainable code with proper typing and architecture.",
+      "expertise": [
+        "Type-safe backend applications with comprehensive TypeScript implementation",
+        "Scalable REST APIs and backend services",
+        "AWS cloud solutions and infrastructure setup",
+        "Legacy code modernization and refactoring",
+        "Database design and optimization",
+        "Full-stack application development"
+      ],
+      "focus": [
+        "Advanced TypeScript implementation (interfaces, types, enums)",
+        "Modern ECMAScript features adoption",
+        "Backend architecture optimization",
+        "AWS service integration and management"
+      ]
+    }
+  },
+  "services": [
+    {
+      "icon": "fas fa-server",
+      "title": "Desarrollo Backend",
+      "description": "APIs RESTful escalables con Node.js, TypeScript y bases de datos optimizadas. Arquitectura limpia y código mantenible con tipado fuerte."
+    },
+    {
+      "icon": "fas fa-cloud",
+      "title": "Soluciones AWS",
+      "description": "Infraestructura cloud con Lambda, EC2, RDS, S3, CloudWatch, Load Balancer, Route 53. Configuración, despliegue y optimización de servicios en la nube."
+    },
+    {
+      "icon": "fas fa-code",
+      "title": "Migración a TypeScript",
+      "description": "Modernización de código JavaScript legacy a TypeScript. Implementación de tipos, interfaces y mejores prácticas de desarrollo."
+    },
+    {
+      "icon": "fas fa-layer-group",
+      "title": "Desarrollo Full-Stack",
+      "description": "Aplicaciones web completas con React frontend y Node.js/Express backend. Integraciones de API, microservicios, bases de datos y despliegue."
+    }
+  ],
+  "projects": [
+    {
+      "name": "LessTrafic",
+      "title": "LessTrafic - Sistema de Sectorización",
+      "description": "Sistema avanzado de análisis y optimización geo-espacial desarrollado para resolver problemas de distribución y logística. La plataforma procesaba datos geo-referenciales en tiempo real, implementando algoritmos de machine learning (K-means) para identificar patrones y centroides dinámicos, permitiendo una sectorización inteligente y optimizada que mejoraba significativamente la eficiencia en rutas y distribución de recursos.",
+      "technologies": [
+        "JavaScript",
+        "Leaflet",
+        "R",
+        "Algoritmos",
+        "OpenStreetMaps"
+      ],
+      "image": "/assets/lesstraffic.jpg",
+      "links": {
+        "demo": "#",
+        "code": "#"
+      }
+    },
+    {
+      "name": "Impresora Epson",
+      "title": "Control de Impresoras Térmicas",
+      "description": "Sistema avanzado de control de impresoras térmicas que elimina la dependencia de controladores específicos del sistema operativo. Desarrollé un servidor en Node.js que se ejecuta como servicio y traduce comandos de aplicación a instrucciones hexadecimales nativas del hardware, permitiendo el control completo de funciones como impresión de recibos, corte automático, manejo de fuentes y gestión de periféricos desde cualquier plataforma mediante una API estandarizada.",
+      "technologies": ["Node.js", "JavaScript", "Multiplataforma", "Hardware"],
+      "image": "/assets/epson.png",
+      "links": {
+        "demo": "#",
+        "code": "#"
+      }
+    },
+    {
+      "name": "Facturando",
+      "title": "Facturando - Sistema de Facturación",
+      "description": "Sistema completo de facturación electrónica desarrollado desde cero, integrado con los servicios del SRI de Ecuador. La plataforma incluía módulos para gestión de clientes, control de inventario, emisión de facturas, notas de crédito y débito, cumpliendo con los requisitos tributarios locales. Como uno de mis primeros proyectos full-stack, representó un hito importante en mi desarrollo profesional, demostrando mi capacidad para implementar soluciones complejas y sentando las bases para mi posterior especialización en arquitecturas backend escalables.",
+      "technologies": [
+        "React",
+        "Node.js",
+        "Express",
+        "ECMAScript 6+",
+        "APIs SRI Ecuador",
+        "Facturación Electrónica"
+      ],
+      "image": "/assets/facturando.jpg",
+      "links": {
+        "demo": "#",
+        "code": "#"
+      }
+    },
+    {
+      "name": "AWS Logs Analyzer",
+      "title": "AWS CloudWatch Logs Analyzer & Reprocessor",
+      "description": "Sistema desarrollado en Node.js y TypeScript que consulta logs de AWS CloudWatch por patrones de búsqueda (errores, timeouts, keywords personalizados). Identifica los IDs de logs relacionados y extrae el mensaje completo para permitir el reprocesamiento, ya sea enviándolo a una cola SQS o reprocesando el request original.",
+      "technologies": [
+        "Node.js",
+        "TypeScript",
+        "AWS CloudWatch",
+        "AWS SQS",
+        "AWS SDK",
+        "Patrones de Búsqueda",
+        "Reprocesamiento"
+      ],
+      "image": "/assets/aws.png",
+      "links": {
+        "demo": "#",
+        "code": "#"
+      }
+    }
+  ],
+  "experience": [
+    {
+      "company": "FERREMUNDO S.A.S.",
+      "position": "Desarrollador de Software",
+      "period": "2025 - Actual",
+      "description": "Especializado en desarrollo backend con enfoque en tecnologías cloud-native y serverless. Trabajo extensivamente con TypeScript en Serverless Framework (v3/v4) y AWS CDK, implementando patrones modernos como Inversión de Control. Gestiono el ecosistema completo de AWS incluyendo servicios de computación, bases de datos, almacenamiento y monitoreo. Desarrollo bajo procesos estructurados con documentación detallada y mentoría de technical leaders. Este rol me permite profundizar en arquitecturas serverless mientras mantengo habilidades frontend con React/Next.js para contribuciones puntuales.",
+      "technologies": [
+        "Amazon Web Services (AWS)",
+        "Serverless Framework",
+        "Cloud Infrastructure",
+        "TypeScript",
+        "Node.js"
+      ],
+      "location": "Ecuador · En remoto",
+      "type": "Jornada completa"
+    },
+    {
+      "company": "Profesional Independiente",
+      "position": "Programador Full Stack JS",
+      "period": "2023 - 2025",
+      "description": "Desarrollé aplicaciones full-stack para clientes internacionales utilizando un stack tecnológico diversificado que incluye TypeScript con Node.js y React para proyectos modernos, PHP con Laravel para aplicaciones web empresariales, y C# con .NET Framework para soluciones establecidas. Mi enfoque principal fue el desarrollo de backend y APIs escalables, adaptándome a diferentes ecosistemas tecnológicos según los requerimientos de cada proyecto.",
+      "technologies": [
+        "TypeScript",
+        "Node.js",
+        "React",
+        "PHP",
+        "Laravel",
+        "C#",
+        ".NET Framework",
+        "Backend Development",
+        "APIs Escalables",
+        "Full Stack Architecture"
+      ],
+      "location": "Guayaquil, Guayas, Ecuador · En remoto",
+      "type": "Freelance"
+    },
+    {
+      "company": "Papagayosms S.A.",
+      "position": "Programador Full Stack",
+      "period": "2021 - 2023",
+      "description": "Inicié como desarrollador backend especializado en TypeScript, JavaScript y Node.js, expandiendo mis responsabilidades hasta convertirme en desarrollador full-stack. Colaborando el desarrollo de interfaces de usuario con React, Vue y TypeScript, mientras mantenía proyectos legacy en PHP con Laravel y Blade. Gestioné integralmente la infraestructura AWS, configurando y optimizando servicios como EC2, Route 53, Load Balancers y CloudWatch. Esta experiencia representó mi mayor crecimiento profesional, consolidando mi expertise en arquitecturas escalables y desarrollo full-stack.",
+      "technologies": [
+        "Desarrollo front end",
+        "Express.js",
+        "AWS",
+        "React",
+        "Node.js",
+        "TypeScript",
+        "JavaScript",
+        "PostgreSQL",
+        "APIs RESTful",
+        "PHP"
+      ],
+      "location": "Ecuador · En remoto",
+      "type": "Jornada completa"
+    },
+    {
+      "company": "Diario El Universo",
+      "position": "Desarrollador web",
+      "period": "2020 - 2021",
+      "description": "Formé parte del equipo de desarrollo del principal diario de Ecuador, trabajando con el stack tecnológico de Arc Publishing - la plataforma CMS enterprise utilizada por The Washington Post y propiedad de Jeff Bezos. Especializado en frontend con React.js y TypeScript, desarrollé componentes y features utilizando Fusion Framework, integrando APIs mediante GraphQL para crear experiencias digitales de alto rendimiento en un entorno de medios de comunicación a gran escala.",
+      "technologies": ["React.js", "TypeScript"],
+      "location": "Guayaquil, Guayas, Ecuador",
+      "type": "Jornada completa"
+    },
+    {
+      "company": "Yideasa S.A.",
+      "position": "Desarrollador full stack",
+      "period": "2019 - 2020",
+      "description": "Desarrollé el sistema de facturación electrónica 'Facturando' desde cero, responsable de todo el ciclo de vida del software. Diseñé el modelo entidad-relación y la base de datos, implementé el backend con Node.js y el frontend con React.js utilizando arquitectura MVC. Integré los servicios del SRI de Ecuador para la emisión de comprobantes electrónicos y administré la infraestructura AWS. El sistema manejaba gestión completa de clientes, inventario, facturas, notas de crédito y débito, representando un hito fundamental en mi desarrollo como ingeniero full-stack.",
+      "technologies": ["TypeScript", "ReactJS", "Node.js", "AWS", "JavaScript"],
+      "location": "Guayaquil",
+      "type": "Jornada completa"
+    }
+  ],
+  "skills": {
+    "categories": [
+      {
+        "name": "Lenguajes de Programación",
+        "skills": [
+          { "name": "TypeScript", "level": "Avanzado", "percentage": 90 },
+          { "name": "JavaScript", "level": "Avanzado", "percentage": 98 },
+          { "name": "Node.js", "level": "Avanzado", "percentage": 88 }
+        ]
+      },
+      {
+        "name": "Frontend",
+        "skills": [
+          { "name": "React", "level": "Avanzado", "percentage": 95 },
+          { "name": "HTML/CSS", "level": "Avanzado", "percentage": 90 }
+        ]
+      },
+      {
+        "name": "Backend & Bases de Datos",
+        "skills": [
+          { "name": "Express.js", "level": "Avanzado", "percentage": 85 },
+          { "name": "PostgreSQL", "level": "Intermedio", "percentage": 70 },
+          { "name": "MongoDB", "level": "Intermedio", "percentage": 70 }
+        ]
+      },
+      {
+        "name": "Cloud & DevOps",
+        "skills": [
+          { "name": "AWS", "level": "Avanzado", "percentage": 90 },
+          { "name": "Git", "level": "Avanzado", "percentage": 85 },
+          { "name": "Docker", "level": "Intermedio", "percentage": 65 }
+        ]
+      }
+    ],
+    "main": [
+      "TypeScript",
+      "Node.js",
+      "AWS (Lambda, EC2, RDS, S3, CloudWatch, Load Balancer, Route 53, SQS, DynamoDB)",
+      "React",
+      "PostgreSQL",
+      "Express.js"
+    ],
+    "databases": ["PostgreSQL", "MySQL", "MongoDB", "SQL Server", "Redis"],
+    "frontend": ["React", "Next.js", "jQuery", "Chart.js", "JWT"],
+    "additional": [
+      "PHP (Laravel, Symfony)",
+      "C#",
+      "Python",
+      "Bash",
+      "Integración de APIs"
+    ],
+    "core": [
+      "TypeScript",
+      "Node.js",
+      "JavaScript",
+      "React.js",
+      "Amazon Web Services (AWS)"
+    ]
+  },
+  "education": [
+    {
+      "institution": "Universidad de Guayaquil",
+      "degree": "Ingeniería de sistemas",
+      "period": "2010 - 2019",
+      "description": "Ingeniero titulado",
+      "technologies": [
+        "TypeScript",
+        "React.js",
+        "Software Engineering",
+        "Estructuras de Datos",
+        "Sistemas operativos"
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Educate Introduction to Generative AI",
+      "issuer": "Amazon Web Services (AWS)",
+      "date": "mar. 2025",
+      "credential": null
+    },
+    {
+      "name": "Scrum Foundation Professional Certification",
+      "issuer": "CertiProf",
+      "date": "nov. 2024",
+      "expiration": "nov. 2027",
+      "credential": "101659379"
+    },
+    {
+      "name": "Carrera de desarrollador web",
+      "issuer": "Platzi",
+      "date": "oct. 2019",
+      "expiration": "dic. 2020",
+      "skills": [
+        "React.js",
+        "Node.js",
+        "Tailwind CSS",
+        "CSS",
+        "HTML",
+        "Webpack",
+        "Babel.js"
+      ]
+    }
+  ],
+  "social": {
+    "linkedin": "https://www.linkedin.com/in/douglas-natha-arias-39bba4140/",
+    "github": "https://github.com/Rickygx90",
+    "twitter": "https://x.com/DouglasNatha",
+    "email": "rickygx.90@gmail.com"
+  },
+  "metadata": {
+    "seo": {
+      "description": "Douglas Natha Arias - Desarrollador Full-Stack especializado en TypeScript, Node.js y AWS. +7 años de experiencia en backend, APIs escalables y soluciones cloud. Portfolio profesional con proyectos reales.",
+      "keywords": "desarrollador full-stack, JavaScript, TypeScript, Node.js, AWS, backend, APIs, desarrollo web, portfolio, Ecuador, Guayaquil"
+    },
+    "lastUpdated": "2024"
+  }
+}

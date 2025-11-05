@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title">Douglas Natha Arias - Currículum Profesional</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../css/styleSelector.css">
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --secondary: #34495e;
+            --accent: #3498db;
+            --light: #ecf0f1;
+            --dark: #2c3e50;
+            --text: #2c3e50;
+            --text-light: #7f8c8d;
+            --border: #bdc3c7;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Georgia', 'Times New Roman', serif;
+        }
+        
+        body {
+            background: var(--light);
+            color: var(--text);
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .resume {
+            display: grid;
+            grid-template-columns: 300px 1fr;
+            background: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            margin: 2rem auto;
+        }
+        
+        /* Sidebar */
+        .sidebar {
+            background: var(--primary);
+            color: white;
+            padding: 3rem 2rem;
+        }
+        
+        .profile {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        
+        .profile-name {
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+        
+        .profile-title {
+            color: var(--light);
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+        
+        .profile-description {
+            font-size: 0.8rem;
+            line-height: 1.5;
+            color: #bdc3c7;
+        }
+        
+        .contact-info {
+            margin-bottom: 2rem;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            margin-bottom: 1rem;
+            font-size: 0.8rem;
+        }
+        
+        .contact-item i {
+            width: 16px;
+            color: var(--accent);
+        }
+        
+        .skills-category {
+            margin-bottom: 1.5rem;
+        }
+        
+        .skills-category h3 {
+            font-size: 0.9rem;
+            margin-bottom: 0.8rem;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .skill-item {
+            margin-bottom: 0.8rem;
+        }
+        
+        .skill-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 0.3rem;
+        }
+        
+        .skill-name {
+            font-size: 0.8rem;
+        }
+        
+        .skill-level {
+            font-size: 0.7rem;
+            color: #bdc3c7;
+        }
+        
+        .skill-bar {
+            height: 4px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 2px;
+            overflow: hidden;
+        }
+        
+        .skill-progress {
+            height: 100%;
+            background: var(--accent);
+            border-radius: 2px;
+        }
+        
+        /* Main Content */
+        .main-content {
+            padding: 3rem 2.5rem;
+        }
+        
+        .section {
+            margin-bottom: 2.5rem;
+        }
+        
+        .section-title {
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--accent);
+            color: var(--primary);
+        }
+        
+        /* Experience */
+        .experience-item {
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+        
+        .experience-item:last-child {
+            border-bottom: none;
+        }
+        
+        .experience-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 0.5rem;
+        }
+        
+        .experience-title {
+            font-weight: bold;
+            font-size: 1rem;
+        }
+        
+        .experience-company {
+            color: var(--accent);
+            font-size: 0.9rem;
+            margin-bottom: 0.3rem;
+        }
+        
+        .experience-date {
+            color: var(--text-light);
+            font-size: 0.8rem;
+            font-style: italic;
+        }
+        
+        .experience-description {
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+        
+        /* Projects */
+        .project-item {
+            margin-bottom: 1.5rem;
+        }
+        
+        .project-title {
+            font-weight: bold;
+            font-size: 1rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .project-description {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            margin-bottom: 0.5rem;
+        }
+        
+        .project-tech {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.3rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .tech-tag {
+            background: var(--light);
+            color: var(--text-light);
+            padding: 0.2rem 0.6rem;
+            font-size: 0.7rem;
+            border-radius: 3px;
+        }
+        
+        /* Education */
+        .education-item {
+            margin-bottom: 1.5rem;
+        }
+        
+        .education-degree {
+            font-weight: bold;
+            font-size: 1rem;
+            margin-bottom: 0.3rem;
+        }
+        
+        .education-school {
+            color: var(--accent);
+            font-size: 0.9rem;
+            margin-bottom: 0.3rem;
+        }
+        
+        .education-date {
+            color: var(--text-light);
+            font-size: 0.8rem;
+            font-style: italic;
+        }
+        
+        /* Certifications */
+        .certification-item {
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+        }
+        
+        .certification-name {
+            font-weight: bold;
+            margin-bottom: 0.2rem;
+        }
+        
+        .certification-issuer {
+            color: var(--text-light);
+            font-size: 0.8rem;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .resume {
+                grid-template-columns: 1fr;
+            }
+            
+            .sidebar {
+                padding: 2rem 1.5rem;
+            }
+            
+            .main-content {
+                padding: 2rem 1.5rem;
+            }
+        }
+        
+        @media print {
+            body {
+                background: white;
+            }
+            
+            .resume {
+                box-shadow: none;
+                margin: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="resume">
+            <!-- Sidebar -->
+            <div class="sidebar">
+                <div class="profile">
+                    <div class="profile-name" id="profile-name">Douglas Natha Arias</div>
+                    <div class="profile-title" id="profile-title">Full-Stack JavaScript Engineer</div>
+                    <div class="profile-description" id="profile-description">
+                        Especializado en TypeScript, Node.js y AWS con más de 5 años de experiencia desarrollando soluciones backend escalables.
+                    </div>
+                </div>
+                
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span id="contact-email">rickygx.90@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span id="contact-phone">+593 99 637 3523</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-linkedin"></i>
+                        <span id="contact-linkedin">linkedin.com/in/douglas-natha-arias</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-globe"></i>
+                        <span id="contact-website">rickygx90.github.io/douglasweb/</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span id="contact-location">Guayaquil, Ecuador</span>
+                    </div>
+                </div>
+                
+                <div id="skills-sidebar">
+                    <!-- Las habilidades se cargarán dinámicamente con JavaScript -->
+                </div>
+            </div>
+            
+            <!-- Main Content -->
+            <div class="main-content">
+                <div class="section">
+                    <div class="section-title">Experiencia Profesional</div>
+                    <div id="experience-content">
+                        <!-- La experiencia se cargará dinámicamente con JavaScript -->
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">Proyectos Destacados</div>
+                    <div id="projects-content">
+                        <!-- Los proyectos se cargarán dinámicamente con JavaScript -->
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">Educación</div>
+                    <div id="education-content">
+                        <!-- La educación se cargará dinámicamente con JavaScript -->
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">Certificaciones</div>
+                    <div id="certifications-content">
+                        <!-- Las certificaciones se cargarán dinámicamente con JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SELECTOR DE PLANTILLAS -->
+    <div class="template-selector">
+        <button class="template-toggle" id="templateToggle">
+            <i class="fas fa-palette"></i>
+        </button>
+        <div class="template-modal" id="templateModal">
+            <h3><i class="fas fa-paint-brush"></i> Cambiar Diseño</h3>
+            <ul class="template-list" id="templateList">
+                <li class="template-item" data-template="../index.html">
+                    <div class="template-item-name">
+                        <i class="fas fa-check"></i> Modern Dark
+                    </div>
+                    <div class="template-item-description">Diseño actual - Tema oscuro profesional</div>
+                </li>
+                <li class="template-item" data-template="consola.html">
+                    <div class="template-item-name">
+                        <i class="fas fa-terminal"></i> Estilo Consola
+                    </div>
+                    <div class="template-item-description">Interfaz tipo terminal de comandos</div>
+                </li>
+                <li class="template-item active" data-template="cv.html">
+                    <div class="template-item-name">
+                        <i class="fas fa-file-alt"></i> CV Tradicional
+                    </div>
+                    <div class="template-item-description">Diseño clásico de curriculum</div>
+                </li>
+                <li class="template-item" data-template="corpprofesional.html">
+                    <div class="template-item-name">
+                        <i class="fas fa-building"></i> Corporativo
+                    </div>
+                    <div class="template-item-description">Estilo profesional empresarial</div>
+                </li>
+                <li class="template-item" data-template="miniblancoele.html">
+                    <div class="template-item-name">
+                        <i class="fas fa-palette"></i> Blanco Elegante
+                    </div>
+                    <div class="template-item-description">Tema claro y elegante</div>
+                </li>
+                <li class="template-item" data-template="minidarktheme.html">
+                    <div class="template-item-name">
+                        <i class="fas fa-moon"></i> Minimal Dark
+                    </div>
+                    <div class="template-item-description">Tema oscuro minimalista</div>
+                </li>
+                <li class="template-item" data-template="minclaro.html">
+                    <div class="template-item-name">
+                        <i class="fas fa-sun"></i> Minimal Claro
+                    </div>
+                    <div class="template-item-description">Tema claro minimalista</div>
+                </li>
+                <li class="template-item" data-template="first.html">
+                    <div class="template-item-name">
+                        <i class="fas fa-star"></i> First Design
+                    </div>
+                    <div class="template-item-description">Primer diseño creado</div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        // Console Data Loader para la plantilla de CV
+        class ConsoleDataLoader {
+            constructor(dataUrl) {
+                this.dataUrl = dataUrl;
+                this.data = null;
+            }
+
+            async loadData() {
+                try {
+                    const response = await fetch(this.dataUrl);
+                    this.data = await response.json();
+                    return this.data;
+                } catch (error) {
+                    console.error('Error loading data:', error);
+                }
+            }
+
+            populateProfile() {
+                if (!this.data) return;
+
+                const personal = this.data.personal;
+                
+                // Update page title
+                document.getElementById('page-title').textContent = `${personal.name} - ${personal.title}`;
+                
+                // Update profile section
+                document.getElementById('profile-name').textContent = personal.name;
+                document.getElementById('profile-title').textContent = personal.title;
+                document.getElementById('profile-description').textContent = personal.description;
+            }
+
+            populateContact() {
+                if (!this.data) return;
+
+                const personal = this.data.personal;
+                
+                // Update contact information
+                document.getElementById('contact-email').textContent = personal.contact.email;
+                document.getElementById('contact-phone').textContent = personal.contact.phone;
+                document.getElementById('contact-linkedin').textContent = personal.contact.linkedin;
+                document.getElementById('contact-website').textContent = personal.contact.website;
+                document.getElementById('contact-location').textContent = personal.location;
+            }
+
+            populateSkills() {
+                if (!this.data || !this.data.skills) return;
+
+                const skillsSidebar = document.getElementById('skills-sidebar');
+                
+                // Si tenemos la nueva estructura con categorías detalladas y niveles
+                if (this.data.skills.categories) {
+                    skillsSidebar.innerHTML = this.data.skills.categories.map(category => `
+                        <div class="skills-category">
+                            <h3>${category.name}</h3>
+                            ${category.skills.map(skill => `
+                                <div class="skill-item">
+                                    <div class="skill-header">
+                                        <span class="skill-name">${skill.name}</span>
+                                        <span class="skill-level">${skill.level}</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" style="width: ${skill.percentage}%"></div>
+                                    </div>
+                                </div>
+                            `).join('')}
+                        </div>
+                    `).join('');
+                } else {
+                    // Fallback a la estructura antigua sin niveles
+                    const skills = this.data.skills;
+                    
+                    // Mapeo de categorías fijas con niveles por defecto
+                    const defaultCategories = [
+                        {
+                            name: "Tecnologías Principales",
+                            skills: skills.main.map(skill => ({ name: skill, level: "Avanzado", percentage: 85 }))
+                        },
+                        {
+                            name: "Bases de Datos",
+                            skills: skills.databases.map(skill => ({ name: skill, level: "Intermedio", percentage: 75 }))
+                        },
+                        {
+                            name: "Frontend",
+                            skills: skills.frontend.map(skill => ({ name: skill, level: "Intermedio", percentage: 70 }))
+                        },
+                        {
+                            name: "Herramientas",
+                            skills: skills.additional.map(skill => ({ name: skill, level: "Básico", percentage: 60 }))
+                        }
+                    ];
+                    
+                    skillsSidebar.innerHTML = defaultCategories.map(category => `
+                        <div class="skills-category">
+                            <h3>${category.name}</h3>
+                            ${category.skills.map(skill => `
+                                <div class="skill-item">
+                                    <div class="skill-header">
+                                        <span class="skill-name">${skill.name}</span>
+                                        <span class="skill-level">${skill.level}</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" style="width: ${skill.percentage}%"></div>
+                                    </div>
+                                </div>
+                            `).join('')}
+                        </div>
+                    `).join('');
+                }
+            }
+
+            populateExperience() {
+                if (!this.data || !this.data.experience) return;
+
+                const experienceContent = document.getElementById('experience-content');
+                
+                experienceContent.innerHTML = this.data.experience.map(exp => `
+                    <div class="experience-item">
+                        <div class="experience-header">
+                            <div>
+                                <div class="experience-title">${exp.position}</div>
+                                <div class="experience-company">${exp.company}</div>
+                            </div>
+                            <div class="experience-date">${exp.period}</div>
+                        </div>
+                        <div class="experience-description">
+                            ${exp.description}
+                        </div>
+                    </div>
+                `).join('');
+            }
+
+            populateProjects() {
+                if (!this.data || !this.data.projects) return;
+
+                const projectsContent = document.getElementById('projects-content');
+                
+                projectsContent.innerHTML = this.data.projects.map(project => `
+                    <div class="project-item">
+                        <div class="project-title">${project.title}</div>
+                        <div class="project-description">
+                            ${project.description}
+                        </div>
+                        <div class="project-tech">
+                            ${project.technologies.map(tech => 
+                                `<div class="tech-tag">${tech}</div>`
+                            ).join('')}
+                        </div>
+                    </div>
+                `).join('');
+            }
+
+            populateEducation() {
+                if (!this.data || !this.data.education) return;
+
+                const educationContent = document.getElementById('education-content');
+                
+                educationContent.innerHTML = this.data.education.map(edu => `
+                    <div class="education-item">
+                        <div class="education-degree">${edu.degree}</div>
+                        <div class="education-school">${edu.institution}</div>
+                        <div class="education-date">${edu.period}</div>
+                    </div>
+                `).join('');
+            }
+
+            populateCertifications() {
+                if (!this.data || !this.data.certifications) return;
+
+                const certificationsContent = document.getElementById('certifications-content');
+                
+                certificationsContent.innerHTML = this.data.certifications.map(cert => {
+                    let dateInfo = cert.date;
+                    if (cert.expiration) {
+                        dateInfo += ` - Expira: ${cert.expiration}`;
+                    }
+                    
+                    return `
+                        <div class="certification-item">
+                            <div class="certification-name">${cert.name}</div>
+                            <div class="certification-issuer">${cert.issuer} - ${dateInfo}</div>
+                        </div>
+                    `;
+                }).join('');
+            }
+
+            async init() {
+                await this.loadData();
+                this.populateProfile();
+                this.populateContact();
+                this.populateSkills();
+                this.populateExperience();
+                this.populateProjects();
+                this.populateEducation();
+                this.populateCertifications();
+            }
+        }
+
+        // Initialize when DOM is ready
+        document.addEventListener('DOMContentLoaded', async () => {
+            const dataLoader = new ConsoleDataLoader('../data/profile.json');
+            await dataLoader.init();
+        });
+    </script>
+
+    <script src="../js/styleSelector.js"></script>
+</body>
+</html>

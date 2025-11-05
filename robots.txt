@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+# Deshabilitar crawling de archivos innecesarios
+Disallow: /css/
+Disallow: /js/
+Disallow: /src/
+
+# Sitemap
+Sitemap: https://rickygx90.github.io/douglasweb/sitemap.xml
+
+# Crawl-delay (opcional para evitar sobrecarga)
+Crawl-delay: 1
