@@ -1456,7 +1456,6 @@
     </div>
 
     <script>
-        //aaaa
         class DataLoader {
             constructor(dataUrl) {
                 this.dataUrl = dataUrl;
@@ -1535,6 +1534,11 @@
                 if (heroBadge) heroBadge.textContent = personal.title;
                 
                 this.updateContactInfo(personal.contact, personal.location);
+
+                // ACTUALIZAR ENLACES SOCIALES
+                if (this.data.social) {
+                    this.updateSocialLinks(this.data.social);
+                }
                 
                 this.updateAboutSection(personal);
                 
@@ -1787,6 +1791,56 @@
                 }
 
                 techScroll.innerHTML = techHTML;
+            }
+
+            updateSocialLinks(social) {
+                const socialLinksContainer = document.querySelector('.social-links');
+                if (!socialLinksContainer) return;
+
+                // Limpiar enlaces existentes
+                socialLinksContainer.innerHTML = '';
+
+                // Crear enlaces dinámicamente desde el JSON
+                const socialLinks = [
+                    {
+                        id: 'social-linkedin',
+                        url: social.linkedin,
+                        icon: 'fab fa-linkedin-in',
+                        label: 'Visitar perfil de LinkedIn de Douglas Natha'
+                    },
+                    {
+                        id: 'social-github', 
+                        url: social.github,
+                        icon: 'fab fa-github',
+                        label: 'Visitar perfil de Github de Douglas Natha'
+                    },
+                    {
+                        id: 'social-twitter',
+                        url: social.twitter,
+                        icon: 'fab fa-twitter',
+                        label: 'Visitar perfil de Twitter de Douglas Natha'
+                    },
+                    {
+                        id: 'social-email',
+                        url: `mailto:${social.email}`,
+                        icon: 'fas fa-envelope',
+                        label: 'Enviar correo a Douglas Natha'
+                    }
+                ];
+
+                // Generar HTML para cada enlace social
+                socialLinks.forEach(link => {
+                    const socialLink = document.createElement('a');
+                    socialLink.id = link.id;
+                    socialLink.href = link.url;
+                    socialLink.className = 'social-link';
+                    socialLink.setAttribute('aria-label', link.label);
+                    socialLink.setAttribute('target', '_blank');
+                    socialLink.setAttribute('rel', 'noopener noreferrer');
+                    
+                    socialLink.innerHTML = `<i class="${link.icon}"></i>`;
+                    socialLinksContainer.appendChild(socialLink);
+                });
             }
 
             async init() {
